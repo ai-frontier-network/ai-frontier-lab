@@ -12,10 +12,10 @@
       gtag('config', 'G-GZF5D3TRFF');
     </script>
     
-    <meta name="description" content="会話の途中でAIのルールを変えると、今までは記憶がリセットされて大変でした。">
+    <meta name="description" content="Googleの最新AIが一挙に登場し、日常や仕事のやり方が大きく変わります。">
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Gemini API、会話途中のルール変更が可能に | AI Frontier Lab</title>
+    <title>GoogleがGemini 4シリーズや新AI機能を発表 | AI Frontier Lab</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,26 +58,26 @@
         <!-- メイン記事 (全自動コンパイル置換対象) -->
 <article class="post fade-element">
     <div class="post-meta">
-        <time datetime="2026-12-03T22:33:05+09:00">2026年12月03日 22:33</time>
+        <time datetime="2026-12-04T11:50:41+09:00">2026年12月04日 11:50</time>
         <span class="tag">最新ニュース</span>
-        <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" class="source-link" target="_blank">情報ソース: Google AI Blog</a>
+        <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" class="source-link" target="_blank">情報ソース: Google AI Blog</a>
     </div>
     
-    <h2 class="post-title">Gemini API、会話途中のルール変更が可能に</h2>
+    <h2 class="post-title">GoogleがGemini 4シリーズや新AI機能を発表</h2>
 
     <!-- 第一層：3行まとめ（結論 ＆ 詳細展開） -->
     <section class="summary-card">
         <h3>📌 3行まとめ（結論）</h3>
         <ul>
-            <li>会話の途中でAIへの指示や利用できる機能を変更できる機能の追加</li>
-            <li>過去のやり取りの記憶を壊さずにコストと遅延を抑えた更新の実現</li>
-            <li>Interactions APIのv1betaエンドポイントを通じたプレビュー提供の開始</li>
+            <li>Gemini 4シリーズのNeon、Carbon、Hydrogenが発表された。</li>
+            <li>Genie 4やGemini Omni 1.2 Flashなどの動画・世界生成モデルが拡充された。</li>
+            <li>Pixel 10やApple CarPlayなど向けの新機能が提供開始された。</li>
         </ul>
         <button class="toggle-button text-toggle" data-close-text="🔍 3行まとめのさらに詳しい解説を読む" data-open-text="▲ 詳しい解説を閉じる">🔍 3行まとめのさらに詳しい解説を読む</button>
         <div class="toggle-content">
             <div class="summary-detail">
                 <h3>さらに詳しく知りたい方へ</h3>
-                <p>Googleは、Gemini APIのInteractions API（v1betaエンドポイント）において、会話の途中でシステムへの指示やツールを動的に更新できる新機能をパブリックプレビューとして発表しました。プロダクトマネージャーのTrey Nguyen氏とDaniel Kyme氏によれば、これまでのAIエージェント開発では、何十ターンも続く長い会話の中でルールや権限、利用可能なツールを変更しようとすると、プロンプトキャッシュが無効化されてしまい、AIが会話履歴全体を毎回最初から再処理する必要がありました。そのため、開発者は「ユーザーメッセージとして新しい指示を偽装して送る」か「システム指示やツールを書き直してキャッシュを破棄し、コストとレイテンシ（遅延）を悪化させる」という非効率な回避策に頼らざるを得ませんでした。しかし、今回のアップデートで導入された Interactions APIの「system_input」ステップを活用すると、previous_interaction_idに前のターンのIDを指定し、user_inputの直前にルール変更を挿入することが可能になります。これにより、トップレベルのシステム指示と同等の権限を持つ新しい指示を会話の途中で安全に追加しつつ、それ以前の過去のターンについてはプロンプトキャッシュをそのまま維持できるようになります。また、added_toolsやremoved_toolsパラメータを用いることで、セッションの進行状況に応じてAIが呼び出せる関数（ツール）を動的に増減させることも可能になりました。例えば、初期段階ではget_store_hoursとissue_refundを持たせておき、必要に応じてissue_refundを削除しつつcreate_escalation_ticketを追加するといった柔軟な制御が、キャッシュ効率を落とすことなく実現できます。料金面においても、mid-conversation system instructions自体に追加の追加料金は発生せず、system_inputステップ内のトークンは通常の入力トークンレートで課金されるため、コストを抑えながら高度で複雑な長期稼働型AIエージェントの構築と運用が可能になるという大きなメリットがあります。</p>
+                <p>Googleは2026年11月のAIアップデートを発表し、新たな中核モデルとして「Gemini 4 Neon、Carbon、Hydrogen」を公開した。これらは迅速な実行と深い推論を両立させ、コード記述や科学的ワークフローに対応する。Neonは「1 million-token context window」を備え、密度の高いファイルや高解像度画像を処理できる。また、リアルタイム世界生成モデル「Genie 4」により、「continuous 720p worlds at 24 frames per second」の生成や、テキストや参照画像からの世界構築が可能になった。「Gemini Omni 1.2 Flash」では、「native 15-second video creation」やマルチターン会話編集が「at a 30% lower cost」で提供される。さらに、「AlphaGenome」を通じた病気研究の加速など、科学やインフラ分野の突破口も示され、多様なエコシステム全体でAIの活用が拡大している。</p>
             </div>
         </div>
     </section>
@@ -98,10 +98,10 @@
     <!-- 第二層：初心者向け解説（展開式） -->
     <section class="content-section">
         <h3>💡 つまり、どういうこと？<br>（初心者向け解説）</h3>
-        <p>会話の途中でAIのルールを変えると、今までは記憶がリセットされて大変でした。</p>
+        <p>Googleの最新AIが一挙に登場し、日常や仕事のやり方が大きく変わります。</p>
         <button class="toggle-button" data-close-text="📖 つまり？ の続きを詳しく読む" data-open-text="▲ 閉じる">📖 つまり？ の続きを詳しく読む</button>
         <div class="toggle-content">
-            <p>たとえば、あなたがレストランの新人スタッフを教育している場面を想像してください。最初の段階では「笑顔でいらっしゃいませと言うこと」「メニューを案内すること」だけを教えておきます。しかし、途中で「今日はお店が混雑しているので、新規のお客様の案内は一時的にストップし、お会計の対応だけに切り替えてください」という新しいルールを追加したい場合が起きます。これまでのAIの仕組みでは、新しいルールを教えるたびに、スタッフがそれまでの会話の最初からすべてをもう一度覚え直さなければならず、時間も手間もかかっていました。しかし今回の新しい機能を使うと、AIのこれまでの記憶をそのまま残した状態のままで、パッと新しいルールだけをその場で追加できるようになります。まるで、料理をしている途中で火加減の調整だけをスマートに変えるかのように、無駄な手間をかけずにAIの動きをその場で柔軟にコントロールできるようになる、非常に便利な仕組みです。</p>
+            <p>たとえば、たくさんの道具が入った万能な救急箱を想像してください。今回のGoogleの発表は、その救急箱の中に、料理が得意な道具や、絵を描くのが得意な道具、遠くを見渡せる望遠鏡など、さらに強力で新しい道具がたくさん追加されたような状態です。これまでは時間がかかっていた長い文章の読み込みや、頭を悩ませていたプログラミングの作業が、新しいAIモデルの登場によって驚くほどスムーズになります。さらに、自分で言葉を話しかけるだけでゲームのような仮想世界をリアルタイムで作ってくれる機能や、車を運転しながらでも安全に自然な会話で仕事の相談ができる機能など、私たちの毎日の生活がまるでSF映画のように便利で快適になる体験が次々と用意されています。</p>
         </div>
     </section>
 
@@ -111,8 +111,8 @@
         <div class="action-box">
             <h3>一般ユーザーへの影響とおすすめ</h3>
             <ul>
-                <li>長期にわたるチャットボットや自動化ツールの開発において、コストや読み込み時間を抑えた高度なエージェント制御が可能になります。</li>
-                <li>Gemini APIのドキュメントを確認し、Interactions APIのv1betaエンドポイントを使った実装を今すぐ試してみましょう。</li>
+                <li>Google Workspaceや検索機能におけるGemini 4 Hydrogenの活用により、ビジネスでの調べ物や日常のタスク管理が効率化される。</li>
+                <li>Google VidsやGeminiアプリを通じて、まずは無料枠で15秒動画の作成や新機能を実際に試してみる。</li>
             </ul>
         </div>
     </section>
@@ -142,16 +142,6 @@
     <div class="grid-container">
         <!-- 🔴 ここに2番目以降のニュース一覧が差し込まれます -->
         
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
-                    <h3>生成AIが牽引、東南アジア経済1兆ドル突破へ</h3>
-                    <p>AIがあなたの買い物や旅行をまるっと手伝ってくれる未来が、もうすぐそこまで来ています。</p>
-                    <a href="articles/southeast-asia-digital-economy-ai-surge.html">続きを読む &rarr;</a>
-                </article>
-            
                 <article class="article-card fade-element">
                     <div class="article-meta">
                         <span>AI News</span>
@@ -197,29 +187,9 @@
                         <span>AI News</span>
                         <span>Latest Release</span>
                     </div>
-                    <h3>Stampli、AI活用で開発期間を大幅短縮</h3>
-                    <p>AIがあなたの仕事の時間を劇的に減らす秘密を知りたくありませんか？</p>
-                    <a href="articles/stampli-ai-production-boost.html">続きを読む &rarr;</a>
-                </article>
-            
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
                     <h3>ウォータールー大生がAIプロトタイプ開発、教育と仕事の未来を再構築</h3>
                     <p>AI開発の最前線、学生たちの手で新しい教育と仕事の形が生まれています。</p>
                     <a href="articles/university-of-waterloo-ai-prototypes.html">続きを読む &rarr;</a>
-                </article>
-            
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
-                    <h3>ソフォスがOpenAIのDaybreakを活用し脅威調査時間を96%短縮可能に</h3>
-                    <p>サイバー攻撃の脅威から私たちを守るAIの新しい役割とは？</p>
-                    <a href="articles/sophos-openai-daybreak-cybersecurity-efficiency.html">続きを読む &rarr;</a>
                 </article>
             
                 <article class="article-card fade-element">
@@ -257,19 +227,9 @@
                         <span>AI News</span>
                         <span>Latest Release</span>
                     </div>
-                    <h3>OpenAIが第三者評価の指針を公開、AIの安全な利用を促進</h3>
-                    <p>AIが安全に使えるか、誰がどうやって見極める？</p>
-                    <a href="articles/openai-third-party-ai-evaluation-guidance.html">続きを読む &rarr;</a>
-                </article>
-            
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
-                    <h3>Polimill、OpenAI技術で自治体DXを加速！行政知識活用が可能に</h3>
-                    <p>AIが自治体の仕事を変える？未来の行政サービスに注目。</p>
-                    <a href="articles/polimill-municipalities-ai-knowledge-utilization.html">続きを読む &rarr;</a>
+                    <h3>生成AIが牽引、東南アジア経済1兆ドル突破へ</h3>
+                    <p>AIがあなたの買い物や旅行をまるっと手伝ってくれる未来が、もうすぐそこまで来ています。</p>
+                    <a href="articles/southeast-asia-digital-economy-ai-surge.html">続きを読む &rarr;</a>
                 </article>
             
                 <article class="article-card fade-element">
@@ -287,16 +247,6 @@
                         <span>AI News</span>
                         <span>Latest Release</span>
                     </div>
-                    <h3>OpenAIとServiceNowが連携強化、業務効率化が加速</h3>
-                    <p>企業がお仕事をもっと賢く、速く進めるための秘密兵器。</p>
-                    <a href="articles/openai-servicenow-partnership-expansion.html">続きを読む &rarr;</a>
-                </article>
-            
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
                     <h3>Proactionが次世代フリート管理を高速化</h3>
                     <p>AIが物流の未来をどう変えるのか、見てみましょう。</p>
                     <a href="articles/proaction-fleet-management-ai.html">続きを読む &rarr;</a>
@@ -307,9 +257,9 @@
                         <span>AI News</span>
                         <span>Latest Release</span>
                     </div>
-                    <h3>OpenAI、米政府と組みAIで科学発見を加速へ</h3>
-                    <p>AIが未来の科学研究を大きく変える可能性を秘めていることをご存存じですか？</p>
-                    <a href="articles/openai-us-doe-science-acceleration.html">続きを読む &rarr;</a>
+                    <h3>Pollo AI、アイデアから高精細動画広告生成が可能に</h3>
+                    <p>アイデアを瞬時に映像化する未来が、もう現実に。</p>
+                    <a href="articles/pollo-ai-cinematic-video-ads.html">続きを読む &rarr;</a>
                 </article>
             
                 <article class="article-card fade-element">
@@ -317,9 +267,49 @@
                         <span>AI News</span>
                         <span>Latest Release</span>
                     </div>
-                    <h3>Pollo AI、アイデアから高精細動画広告生成が可能に</h3>
-                    <p>アイデアを瞬時に映像化する未来が、もう現実に。</p>
-                    <a href="articles/pollo-ai-cinematic-video-ads.html">続きを読む &rarr;</a>
+                    <h3>Stampli、AI活用で開発期間を大幅短縮</h3>
+                    <p>AIがあなたの仕事の時間を劇的に減らす秘密を知りたくありませんか？</p>
+                    <a href="articles/stampli-ai-production-boost.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>ソフォスがOpenAIのDaybreakを活用し脅威調査時間を96%短縮可能に</h3>
+                    <p>サイバー攻撃の脅威から私たちを守るAIの新しい役割とは？</p>
+                    <a href="articles/sophos-openai-daybreak-cybersecurity-efficiency.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>ReplitがAI無料モード提供開始、アイデアをソフトウェア化可能に</h3>
+                    <p>AI開発がもっと身近になる、画期的なサービスが登場しました。</p>
+                    <a href="articles/replit-free-mode-gpt-5-6-luna.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>Polimill、OpenAI技術で自治体DXを加速！行政知識活用が可能に</h3>
+                    <p>AIが自治体の仕事を変える？未来の行政サービスに注目。</p>
+                    <a href="articles/polimill-municipalities-ai-knowledge-utilization.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>OpenAI、米政府と組みAIで科学発見を加速へ</h3>
+                    <p>AIが未来の科学研究を大きく変える可能性を秘めていることをご存存じですか？</p>
+                    <a href="articles/openai-us-doe-science-acceleration.html">続きを読む &rarr;</a>
                 </article>
             
                 <article class="article-card fade-element">
@@ -340,36 +330,6 @@
                     <h3>OpenAI、ウクライナのサイバー防衛を支援</h3>
                     <p>AIが国の守りに？ウクライナのサイバー防衛を助ける技術が登場します。</p>
                     <a href="articles/openai-ukraine-cyber-defense.html">続きを読む &rarr;</a>
-                </article>
-            
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
-                    <h3>OpenAIとSnowflake提携、企業データ活用が加速</h3>
-                    <p>あなたの会社のデータが、もっと賢くなる未来がやってきます。</p>
-                    <a href="articles/openai-snowflake-enterprise-data-partnership.html">続きを読む &rarr;</a>
-                </article>
-            
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
-                    <h3>OpenAI、AIの「思考の仕組み」盗む試みを阻止</h3>
-                    <p>AIの「頭の中」を盗もうとする悪い人たちがいるって知っていましたか？</p>
-                    <a href="articles/openai-strengthens-ai-defense.html">続きを読む &rarr;</a>
-                </article>
-            
-                <article class="article-card fade-element">
-                    <div class="article-meta">
-                        <span>AI News</span>
-                        <span>Latest Release</span>
-                    </div>
-                    <h3>ReplitがAI無料モード提供開始、アイデアをソフトウェア化可能に</h3>
-                    <p>AI開発がもっと身近になる、画期的なサービスが登場しました。</p>
-                    <a href="articles/replit-free-mode-gpt-5-6-luna.html">続きを読む &rarr;</a>
                 </article>
             
                 <article class="article-card fade-element">
@@ -410,6 +370,46 @@
                     <h3>OpenAI、ウクライナのニュース組織支援AIプログラムを始動</h3>
                     <p>AIが国際社会の課題解決にどう貢献するのか？</p>
                     <a href="articles/openai-ukraine-news-ai-program.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>OpenAIが第三者評価の指針を公開、AIの安全な利用を促進</h3>
+                    <p>AIが安全に使えるか、誰がどうやって見極める？</p>
+                    <a href="articles/openai-third-party-ai-evaluation-guidance.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>OpenAIとServiceNowが連携強化、業務効率化が加速</h3>
+                    <p>企業がお仕事をもっと賢く、速く進めるための秘密兵器。</p>
+                    <a href="articles/openai-servicenow-partnership-expansion.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>OpenAIとSnowflake提携、企業データ活用が加速</h3>
+                    <p>あなたの会社のデータが、もっと賢くなる未来がやってきます。</p>
+                    <a href="articles/openai-snowflake-enterprise-data-partnership.html">続きを読む &rarr;</a>
+                </article>
+            
+                <article class="article-card fade-element">
+                    <div class="article-meta">
+                        <span>AI News</span>
+                        <span>Latest Release</span>
+                    </div>
+                    <h3>OpenAI、AIの「思考の仕組み」盗む試みを阻止</h3>
+                    <p>AIの「頭の中」を盗もうとする悪い人たちがいるって知っていましたか？</p>
+                    <a href="articles/openai-strengthens-ai-defense.html">続きを読む &rarr;</a>
                 </article>
             
                 <article class="article-card fade-element">
