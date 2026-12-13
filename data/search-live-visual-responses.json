@@ -1,0 +1,15 @@
+{
+  "title": "Googleの音声検索に視覚的レスポンス機能が登場",
+  "summary_1": "Googleアプリの音声会話機能に視覚的レスポンスが追加",
+  "summary_2": "新モデル「Gemini 4 Live」により画面上にリアルタイムで情報表示",
+  "summary_3": "世界中のサポート地域および言語で本日から利用可能",
+  "summary_detail": "GoogleのプロダクトマネージャーであるTejas Mehta氏は2026年12月10日、音声会話に視覚的な応答を追加する新機能「Search Live adds visual responses to voice conversations」を発表しました。新モデル「Gemini 4 Live」の搭載により、音声での質問に対して、画面上に一目でわかる視覚的な応答がリアルタイムで表示されるようになります。記事内では「Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice conversation」と述べられており、音声による対話を補完する重要な役割を果たします。たとえば、ジンジャーブレッドハウスの組み立てを手伝ってもらう際や、スエードジャケットの修理店を探す際に、GoogleアプリのLiveアイコンをタップしてビデオを有効にし質問すると、会話を中断することなく、手順や比較、地元の店舗リストなどが画面にリアルタイムで表示されます。さらに詳細を確認するためのWebリンクも同時に提供され、ユーザーはより効率的に情報を得ることが可能です。このアップデートは世界中で順次展開されており、AIモードがサポートされているすべての地域と言語で今すぐ試すことができます。",
+  "explanation_intro": "声で話しかけるだけで、画面にパッと絵や文字が出てくるように進化しました。",
+  "explanation_full": "たとえば、料理のレシピを誰かに口頭で教えてもらう場面を想像してみてください。言葉だけで「塩を小さじ1入れて、そのあと混ぜて…」と聞くよりも、目の前に手順が書かれたメモや完成写真がパッと出てくれば、迷わずに作ることができますよね。今回のアップデートは、まさにこれと同じことがAIとの会話でできるようになった機能です。これまで音声だけの会話では、聞いた情報をすべて頭の中で覚えておく必要がありましたが、新しい機能では、AIと声で会話をしているまさにその裏で、大事なポイントやお店のリスト、手順などがリアルタイムでスマホの画面に文字や画像として表示されます。会話の流れを止めることなく、目で見てパッと確認できるため、知りたい情報にすぐたどり着けるようになります。",
+  "action_1": "料理のレシピやDIYの手順など、複雑な作業を音声で調べながら視覚的にも確認できるようになり、作業効率が大幅に向上します。",
+  "action_2": "AndroidまたはiOSのGoogleアプリを開き、Liveアイコンをタップしてビデオを有効にし、実際に話しかけて画面の変化を試してみましょう。",
+  "slug": "search-live-visual-responses",
+  "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "source_name": "Google AI Blog",
+  "template_version": "1.5.0"
+}
