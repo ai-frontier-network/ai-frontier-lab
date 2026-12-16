@@ -1,0 +1,15 @@
+{
+  "title": "Google Flowが進化し、最大60秒のマルチショット動画生成が可能に",
+  "summary_1": "Google Labsが「Google Flow」のアップデートを発表。",
+  "summary_2": "チャット形式で最大60秒のマルチショット動画の作成が可能に。",
+  "summary_3": "Google AI Ultra契約者を対象にデスクトップ版ウェブで早期アクセスを開始。",
+  "summary_detail": "Google LabsのプロダクトマネージャーであるAnika Ahluwalia氏は、チャットスレッド内で計画、生成、スコア付け、編集をシームレスに行える「再設計されたGoogle Flowエージェント」の導入を発表した。Google Flowはこれまで単発のビジュアル生成が中心だったが、アップデートにより最大60秒のマルチショット動画を単一のチャットスレッド内で一貫して制作できるようになる。プロダクトマネージャーの発表によると、「Standard and Deep Thinking modes, Flow works across your project for longer, multi-step productions.」と説明されており、長時間の複雑なマルチステップ制作に対応している。具体的な機能としては、ショットリストの作成、参照画像やロゴの直接アップロードによる文脈の固定、Lyriaを用いた背景サウンドトラックの生成、ナレーションの同期、モーショングラフィックスの追加などが挙げられる。また、全体の動画を最初から作り直すことなく、特定の部分の修正やタイミングの調整ができる「Make targeted fixes to individual frames or voiceover timing without remaking your entire finished video project.」という特徴を持つ。これにより、クリエイターはすべての創造的な決定権を保持したまま、アイデアから完成品までのワークフローを大幅に効率化できるようになる。現在、早期アクセスはデスクトップウェブ上の対象となるGoogle AI Ultra加入者向けに提供が開始されており、今後2027年初頭にかけて順次一般展開される予定である。",
+  "explanation_intro": "AIとの対話だけで、プロ並みの動画編集ができる新機能が登場しました。",
+  "explanation_full": "たとえば、あなたが文化祭の紹介動画を作るために、何枚ものイラストを描いて、音楽のタイミングを合わせて、さらにナレーションを録音し直すという作業を想像してみてください。どこか一ヶ所を直したくなったとき、最初からすべての作業をやり直すとなると大変な労力がかかります。今回のGoogle Flowのアップデートは、まるで「動画作りに詳しい優秀なアシスタント」が常に隣にいてくれるようなものです。あなたが「こんな雰囲気のオープニングにして、ここで音楽を盛り上げて」とチャットで伝えると、アシスタントが構成を考えて映像や音楽を自動で組み立ててくれます。もし途中で「ここのイラストだけ変えたい」と思っても、動画全体をゼロから作り直す必要はなく、その部分だけをピンポイントで修正することができます。面倒な道具の使い方を覚えなくても、頭の中にあるイメージをそのまま形にできる仕組みです。",
+  "action_1": "企業のマーケティング担当者やクリエイターが、プロモーション用の短尺動画を効率的に制作するために活用できます。",
+  "action_2": "Google AI Ultraの対象ユーザーは、デスクトップのウェブブラウザからflow.google.comにアクセスして新しい機能を試してみましょう。",
+  "slug": "google-flow-multi-shot-videos",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "source_name": "Google AI Blog",
+  "template_version": "1.5.0"
+}
