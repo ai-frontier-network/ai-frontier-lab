@@ -1,0 +1,15 @@
+{
+  "title": "Google、政策立案を支援するAI「Policy Compass」を共同開発",
+  "summary_1": "Googleが南アフリカ大統領府とAI研究アシスタントを共同開発",
+  "summary_2": "実際の政策データを用いて経済的な影響を事前に検証可能",
+  "summary_3": "AIは意思決定ではなく人間の補助として活用される方針",
+  "summary_detail": "Google Researchは、南アフリカのプレトリアに位置するステレンボッシュ大学Policy Innovation Labおよび大統領府との間で、2年間の共同研究パートナーシップを締結し、政策立案者向けの初期段階にあるAIリサーチアシスタント「Policy Compass」の共同開発を発表しました。プレトリアでのリビングラボを通じて、実際の政策ケーススタディに沿って、政策担当官らが下書き段階の政策を実世界の公開データに照らし合わせてテストし、意思決定の前にその潜在的な経済的影響を評価する手法を模索しています。さらに、Google Earth AIの地理空間モデルを活用することにより、「traditional government data might miss, such as activity in the informal economy（従来の政府データでは見落とされがちなインフォーマル経済の活動など）」を捕捉できる仕組みも検証されています。安全面においては、「Guardrails are built in from day one: public data only, traceable sources for every finding, and every decision stays with people. AI serves as a compass, not the captain.（公開データのみの使用、すべての発見に対する追跡可能な情報源、そしてすべての決定は常に人間が行うというガードレールが初日から組み込まれている。AIは船長ではなく、コンパスとして機能する）」という原則が掲げられており、AIが主導権を握るのではなく、人間の判断を支える道具として設計されている点が非常に重要です。",
+  "explanation_intro": "AIが政治のルール作りをサポートする新しい仕組みが登場しました。",
+  "explanation_full": "たとえば、学校で遠足の計画を立てるとき、みんなの意見やこれまでの天気のデータ、バスの定員などをノートにまとめて、先生に提出する前に間違いがないか確認するようなものです。もしAIが勝手にルールを決めてしまうと、みんなが困ってしまいますよね。そのため、このAIは「こうするとこういう結果になりそうだよ」と方角を示すコンパス（方位磁針）のような役割にとどまります。最終的にどこに行くかを決めるのは、人間である政治家や専門家たちです。このように、AIは人間を追い越して勝手に動くのではなく、人間がより良い選択肢を見つけるための賢いお手伝いさんとして、安全に活用される仕組みとなっています。",
+  "action_1": "行政や公共政策に関心を持つビジネスパーソンにとって、AIを活用したシミュレーション技術の行政利用における最新動向を知る手がかりとなります。",
+  "action_2": "AIツールを利用する際は、AIにすべてを任せるのではなく、人間が最終的な判断を下す「ヒューマン・イン・ザ・ループ」の重要性を意識して活用しましょう。",
+  "slug": "policy-compass-ai-release",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "source_name": "Google AI Blog",
+  "template_version": "1.5.0"
+}
