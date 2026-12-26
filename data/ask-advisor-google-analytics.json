@@ -1,0 +1,15 @@
+{
+  "title": "Googleアナリティクスに会話型AI「Ask Advisor」が登場",
+  "summary_1": "Googleアナリティクスに会話型AI「Ask Advisor」のベータ版が登場",
+  "summary_2": "Geminiの技術を活用しデータの傾向分析や原因の深掘りが可能に",
+  "summary_3": "英語プロパティを対象に現在利用者のテスト提供が開始",
+  "summary_detail": "Googleは2026年12月8日、Googleアナリティクス向けの新機能として、会話型AI「Ask Advisor」を発表しました。この機能は「An agentic, conversational experience built with Gemini capabilities」として紹介されており、Geminiの技術を基盤とした自律型の対話体験を提供します。従来のアクセス解析ツールでは、ユーザーが自分でグラフや数値を読み解く必要がありましたが、Ask Advisorでは自然な言葉で質問するだけで、例えば「Show me 2026 revenue by month and which age groups convert best（2026年の月別売上と、どの年齢層が最もコンバージョンしているか教えて）」といった複雑なデータ抽出が可能になります。さらに、「Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?（サイバーウィーク中に全体のコンバージョン率が下がり、購入者がどこで離脱したのかその理由）」といった原因の診断まで行う点が最大の特徴です。単なる数値の報告にとどまらず、データの背景にある要因を対話形式で深く探ることができるため、翌年の計画策定における強力なパートナーとなります。現在は英語のプロパティを対象にベータ版として提供されており、ヘルプセンターにてプロンプトのヒントが公開されています。",
+  "explanation_intro": "データの数字を眺めるだけで終わっていませんか？",
+  "explanation_full": "たとえば、あなたが大きなお店を経営していて、毎日の売上やお客さんの人数が書かれた分厚いノートが何冊もあると想像してください。これまでは、そのノートを開いて「先月はなぜお菓子があまり売れなかったんだろう」と自分で何時間もかけて調べなければなりませんでした。しかし、「Ask Advisor」というAIの店員さんがいると、ノートを開いて「先月お菓子が売れなかったのはなぜ？」と口で聞くだけで、店員さんが「実は雨の日に子供連れのお客さんが減ったからですよ」と瞬時に理由まで教えてくれるようなイメージです。難しい計算機や表計算ソフトの使い方を知らなくても、まるで詳しい専門家に相談しているかのように、知りたい情報の答えやその原因にたどり着くことができるようになります。",
+  "action_1": "企業のマーケティング担当者やWebサイトの運営者が、データの分析や売上低下の原因究明を効率的に行うための強力なサポートとして活用できます。",
+  "action_2": "英語のGoogleアナリティクス環境を持つユーザーは、ヘルプセンターのプロンプトのヒントを参照し、実際に「Ask Advisor」に質問してデータを分析してみましょう。",
+  "slug": "ask-advisor-google-analytics",
+  "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "source_name": "Google AI Blog",
+  "template_version": "1.5.0"
+}
