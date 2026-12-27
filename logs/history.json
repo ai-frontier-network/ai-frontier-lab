@@ -2731,5 +2731,16 @@
     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "processed_at": "2026-12-26T03:36:43.684449",
     "status": "published"
+  },
+  {
+    "url": "https://openai.com/index/animating-worlds",
+    "processed_at": "2026-12-27T03:05:36.895986",
+    "status": "skipped",
+    "reason": "description_too_short"
+  },
+  {
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "processed_at": "2026-12-27T03:05:40.501785",
+    "status": "published"
   }
 ]
