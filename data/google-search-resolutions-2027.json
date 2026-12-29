@@ -1,0 +1,15 @@
+{
+  "title": "Google検索のAIモードが個人の目標達成を支援する機能を導入",
+  "summary_1": "Google検索に新年の目標達成を支援する6つの機能を追加。",
+  "summary_2": "AIモードと各種Googleツールを連携し、計画から実行までを一括管理。",
+  "summary_3": "家計管理や運動、言語学習、旅行の予約などをAIがサポート。",
+  "summary_detail": "Googleは、2026年12月28日の公式ブログにて、「Stick to your resolutions with Google Search」を発表し、ユーザーが新年の目標を達成するための6つの新しい検索・AI機能の提供を開始しました。元記事によると「Resolutions are easy to make, but hard to keep. Here are six ways Search can help you save money, exercise more, and stick to your 2027 goals」と述べられており、計画を立てることは簡単でも継続することが難しいという課題に対してGoogle検索がアプローチします。具体的には、米国内においてGoogle WalletをAIモード内のPersonal Intelligenceに安全に接続することで、「map out financial milestones, spot ways to trim unnecessary spending, audit subscriptions, and make the most of your credit card rewards（財務のマイルストーンの作成、不要な支出の削減、サブスクリプションの監査、クレジットカード特典の最大化）」が可能になります。さらに、Canvas機能を用いたカスタムトレーニング計画の作成や、Google Translateを活用した語学のリスニング・スピーキング練習、Google FlightsやAIモードを組み合わせた旅行の旅程作成・価格追跡など、日常のあらゆる目標をシームレスにつなぎます。これにより、単なる情報の検索エンジンから、個人の行動変容を促す「エージェント型AIアシスタント」への進化を示しており、私たちの日常生活やライフスタイルの管理方法に大きな影響を与えることが期待されています。",
+  "explanation_intro": "AIがあなたの目標達成の専属コーチに！",
+  "explanation_full": "たとえば、あなたが「今年こそは貯金を増やして、週に3回は運動し、自炊を頑張りたい」というたくさんの目標を立てたとします。しかし、スケジュール帳を開いて献立を考え、家計簿アプリを開いてお金を計算し、ジムの予定を組むのは、毎日の仕事や学校で疲れているとなかなか続かないものです。これまでは、これらすべての作業をバラバラのアプリや頭の中で管理しなければなりませんでした。今回の新しいGoogle検索のAI機能は、いわば「超優秀なスケジュール管理の秘書」がいつもスマホの中にいてくれるような状態を作ってくれます。あなたが「健康的なお弁当のレシピと、スーパーのどの通路にどの食材があるかまとめた買い物リストを作って」とAIに頼むだけで、まるで執事のように一括で準備を整えてくれるのです。さらに、家計の無駄遣いを見つけてくれたり、英語の練習相手になってくれたりと、三日坊主になりがちな計画を優しく、かつ具体的に手助けしてくれます。",
+  "action_1": "AIモードを活用して家計管理や旅行の計画、食事の献立作成を効率化できる。",
+  "action_2": "Google検索のAIモードを開き、まずは自分の叶えたい目標や計画を入力してみる。",
+  "slug": "google-search-resolutions-2027",
+  "source_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "source_name": "Google AI Blog",
+  "template_version": "1.5.0"
+}
