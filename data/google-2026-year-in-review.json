@@ -1,0 +1,15 @@
+{
+  "title": "Googleが2026年のAI進化を総括、60大発表を公開",
+  "summary_1": "Googleが2026年の主要な発表やモデル更新の総括を公開",
+  "summary_2": "毎月新たなGeminiモデルやハードウェア、機能拡張を実施",
+  "summary_3": "年間を通じて数々のAI技術やツールを市場に投入",
+  "summary_detail": "Googleは2026年の1年間における主要な発表やモデルのアップデートを月ごとに振り返る「Google 2026 year in review: 60 of our biggest launches and model updates」を公開しました。1月のGmailやChromeへのGemini機能の統合から始まり、2月の「Gemini 3.1 Pro」や「Gemini 3 Deep Think」、4月のオープンモデル「Gemma 4」や第8世代TPU、5月のGoogle I/Oでの「Gemini 3.5」や「Gemini Omni」の発表など、多岐にわたる進化が見られました。さらに、下半期には「Gemini 3.7 Flash」や「Gemini Argon」「Gemini Carbon」などのフロンティアモデルが登場し、12月にはサイバーセキュリティ特化の「Gemini Titanium」や高効率モデル「Gemini Helium」で締めくくられました。ハードウェア分野でも「Googlebook」や「Pixel 11」シリーズなどが展開され、同社のAI技術があらゆるプロダクトやサービスに深く統合された1年となりました。",
+  "explanation_intro": "2026年のGoogleのAI進化をひと目で振り返る",
+  "explanation_full": "たとえば、それはまるで超優秀な執事が一年の間に次々と新しい特技を覚え、料理や掃除だけでなく、楽器の演奏や科学の研究まで手伝ってくれるようになったようなものです。Googleは2026年の1年間で、文字を書くのが得意な頭脳や、絵を描くのが得意な頭脳、さらにはスマホやパソコンのなかで私たちの作業をスムーズにしてくれる小さな相棒を何十種類も作り出しました。新しく登場したモデルたちは、私たちが普段使うGmailやマップ、検索などのアプリのなかに入り込み、面倒な調べ物や予定の管理をあっという間に片付けてくれます。まるで、自分専属の何人もの専門家チームがいつも手元にいて、いつでもパッと助けてくれるような便利な世界が現実になりつつあるのです。",
+  "action_1": "日常の検索やGmailなどのGoogle製アプリに組み込まれた最新のAI機能を活用して、業務効率や情報整理を大幅に向上させることが可能です。",
+  "action_2": "まずは自身の利用しているGoogleアカウントや端末で最新のGemini機能やアップデートを有効にし、日々の作業を体験してみましょう。",
+  "slug": "google-2026-year-in-review",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+  "source_name": "Google AI Blog",
+  "template_version": "1.5.0"
+}
